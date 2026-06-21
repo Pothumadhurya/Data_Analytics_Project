@@ -139,12 +139,6 @@ Built an interactive dashboard to visualize:
 
 * Optimize discount strategies to balance revenue growth and profitability.
 
----
-
-##  Dashboard Preview
-
-> ![alt text](image-1.png)
-
 
 ---
 
